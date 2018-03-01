@@ -1,26 +1,43 @@
-# Installation of project
 
-1. Install [nodejs](https://nodejs.org/en/)
-2. Install [yarn](https://yarnpkg.com/en/)
-3. Clone project `git clone https://github.com/ESOF423/attorney-form-builder`
-4. Install project dependencies `yarn install && yarn install --production=false`
+# Installation
+Install [nodejs](https://nodejs.org/en/) and ensure it is installed correctly:
+```
+$ node -v
+```
 
+Install [yarn](https://yarnpkg.com/en/docs/install) and ensure it is installed
+```
+$ yarn -v
+```
 
-# Running the project
-attorney form builder uses react as a front end framework, so it must be preprocessed with babel. To start this preprocessing run
+Install node dependencies
+```
+$ yarn && yarn install --production=false
+```
+
+Run tests
+```
+$ yarn test
+```
+
+# Building and Running
+Start webpack
 ```
 yarn dev
 ```
 
-the node express server must also be started
+Start express server
 ```
 yarn serve
 ```
 
-now you can simply navigate to http://localhost:8080 to view the application
+# Updating on server
 
-you can also run
+```shell
+ssh <username>@server.redstonelab.net # ssh into the server
+cd /var/www/html # go to the html directory
+sudo ./update.sh # run the update script
 ```
-yarn test
-```
-to start the tests
+
+# Bug reporting
+To report bugs, go to the "issues" link on this Github page. 
