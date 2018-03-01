@@ -18,3 +18,9 @@ yarn serve
 ```
 
 now you can simply navigate to http://localhost:8080 to view the application
+
+you can also run
+```
+yarn test
+```
+to start the tests
