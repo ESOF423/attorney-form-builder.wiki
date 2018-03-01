@@ -9,7 +9,7 @@
 # Running the project
 attorney form builder uses react as a front end framework, so it must be preprocessed with babel. To start this preprocessing run
 ```
-yarn dev # starts watching the react files for preprocessing
+yarn dev
 ```
 
 the node express server must also be started
