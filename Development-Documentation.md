@@ -41,3 +41,7 @@ sudo ./update.sh # run the update script
 
 # Bug reporting
 To report bugs, go to the "issues" link on this Github page. 
+
+##Design Diagrams
+![alt text](https://github.com/ESOF423/attorney-form-builder/blob/master/ClassDiagram.png "Class Diagram")
+![alt text](https://github.com/ESOF423/attorney-form-builder/blob/master/DB_Structure.jpg "Database Structure")
